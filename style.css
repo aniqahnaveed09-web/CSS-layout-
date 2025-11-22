@@ -1,0 +1,103 @@
+*{
+margin:0;
+padding: 0;
+box-sizing: border-box;
+}
+
+main{
+
+max-width: 800px;
+background-color: azure;
+max-height: 100vh;
+ margin: auto;     
+
+/* margin auto for bringing website in center */
+}
+
+.logo{
+background-color: gray;
+height: 70px;
+text-align: center;
+align-items: center;
+}
+
+
+.header{
+
+background-color:gray;
+height: 200px;
+margin-top: 30px;
+text-align: center;
+text-align: center;
+align-items: center;
+}
+
+nav{
+ display: flex;
+   margin-top: 20px;
+   gap: 10px;
+}
+
+nav>div{
+ width: 25%;
+ background-color: gray;
+ height: 50px;
+}
+
+.about{
+
+display: flex;
+width: 100%;
+margin-top: 20px;
+gap: 20px;
+
+}
+
+.right-box{
+ width: 50%;
+    display: flex;
+   gap: 20px;
+   flex-direction: column;
+
+  
+}
+
+.box-01{
+   width: 50%;
+   background-color: gray;
+   height: 200px;
+   text-align: center;
+align-items: center;
+}
+
+
+.box-02 {
+
+    background-color: gray;
+     height: 50px;
+  text-align: center;
+  
+}
+
+
+.box-03{
+
+background-color: gray;
+ height: 130px;
+ text-align: center;
+}
+
+
+.footer{
+background-color: gray;
+margin-top: 20px;
+height: 50px;
+text-align: center;
+align-items: center;
+}
+
+
+
+
+
+
